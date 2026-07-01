@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0288/g/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 剃髮儀式
+  edition:
+    short: g
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G104/G104n2273.xml
+    old_id: G104n2273
+hash: sha256:0c3c931d924f4f8c479cb965a8867e71c0af4fafa74de8e77aa9e086ac3db664
