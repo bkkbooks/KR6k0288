@@ -19,9 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0288_000.yaml, hash: 'sha256:0c3c931d924f4f8c479cb965a8867e71c0af4fafa74de8e77aa9e086ac3db664'}
-  - {seq: 1, filename: KR6k0288_001.yaml, hash: 'sha256:0b2cf2f3a330e45ce9db5f34af99b0f8c23012720ceea53c95736375eb93049e'}
+  - {seq: 1, filename: KR6k0288_001.yaml, hash: 'sha256:502b76c2609cf68012f5caeed98a7ecb80c54b047e8bae7c9009a0b751e35efa'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0288_001.markers.yaml, hash: 'sha256:5deca050c43a6b92a5ff6a1b4fc578fb2ef3670f643276315fa67ee7e77402b5'}
+  - {seq: 0, role: markers, filename: assets/KR6k0288_000.markers.yaml, hash: 'sha256:8ad5883da2fdfb1d21589c5f4de466817c021b89bda27f19ecd895a920e7e7d3'}
+  - {seq: 1, role: markers, filename: assets/KR6k0288_001.markers.yaml, hash: 'sha256:dcd6a76e7ae16df8fd2cb47a1951a7482c918d818d95b11491dc90281a453611'}
 table_of_contents:
 - ref:
     seq: 1
@@ -193,7 +194,4 @@ table_of_contents:
   label: 剃髮之前應備手續說明
   type: mulu
   level: 1
-hash: sha256:3150a62f96bb7a05a77d68d151488befe89a64c8fde00eda229223cc6c50f7a8
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:696255495bdd291637aea61142404d8efce72d40bf1b88ca5a3dda8112bd1b2f
