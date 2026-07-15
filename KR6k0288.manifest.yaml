@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0288/v1
 canonical_location: https://kanripo.org/bkk/KR6k0288/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 剃髮儀式
   source:
@@ -19,10 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0288_000.yaml, hash: 'sha256:0c3c931d924f4f8c479cb965a8867e71c0af4fafa74de8e77aa9e086ac3db664'}
-  - {seq: 1, filename: KR6k0288_001.yaml, hash: 'sha256:502b76c2609cf68012f5caeed98a7ecb80c54b047e8bae7c9009a0b751e35efa'}
+  - {seq: 1, filename: KR6k0288_001.yaml, hash: 'sha256:782b1427b0adcc3adbda33c0dfc79e97924cf7956894aea23779b5fb58ee6031'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0288_000.markers.yaml, hash: 'sha256:8ad5883da2fdfb1d21589c5f4de466817c021b89bda27f19ecd895a920e7e7d3'}
-  - {seq: 1, role: markers, filename: assets/KR6k0288_001.markers.yaml, hash: 'sha256:dcd6a76e7ae16df8fd2cb47a1951a7482c918d818d95b11491dc90281a453611'}
+  - {seq: 1, role: markers, filename: assets/KR6k0288_001.markers.yaml, hash: 'sha256:61d36f49eb0c200e9432d959918843260ac140550f2ba9851645e26269684059'}
 table_of_contents:
 - ref:
     seq: 1
@@ -194,4 +194,7 @@ table_of_contents:
   label: 剃髮之前應備手續說明
   type: mulu
   level: 1
-hash: sha256:696255495bdd291637aea61142404d8efce72d40bf1b88ca5a3dda8112bd1b2f
+hash: sha256:9e3d683057849a1ac02363657b7f92d114d5017b9dd157363c39a39e4c8ec507
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
